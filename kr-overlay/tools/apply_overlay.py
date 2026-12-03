@@ -153,6 +153,17 @@ def main():
                         d[src] = ko
                         user_meta += 1
 
+    # entries that map a half-Japanese runtime string to itself ("ランク4のエピック 궁병의 활") are
+    # no translation at all, and an exact hit on them keeps the mod from trying its templates
+    kana = re.compile(r"[\u3040-\u30fa\u30fd-\u30ff]")
+    pruned = 0
+    for name in ("outgame", "descriptions"):
+        d = get(name)
+        for k in [k for k, v in d.items() if v == k and kana.search(k)]:
+            del d[k]
+            pruned += 1
+    print(f"identity entries with Japanese left in removed: {pruned}")
+
     files["outgame"] = order_templates(files["outgame"])
     for name, obj in files.items():
         save(TR / name / "ko_KR.json", obj)

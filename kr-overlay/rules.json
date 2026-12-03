@@ -183,7 +183,7 @@
         },
         {
             "name": "[user] コモン -> 커먼",
-            "key": "コモン",
+            "key": "コモン|코먼",
             "user_choice": true,
             "replace": [
                 [
