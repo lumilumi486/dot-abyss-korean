@@ -5,6 +5,7 @@ The overlay never edits upstream data blindly:
   for a key, upstream wins and the addition is reported as "upstream has it".
     {"<m_table>": {src: ko}}   -> outgame + every field of that static table
     {"_outgame_only": {src: ko}} -> outgame only (strings collected on screen)
+    {"_names": {src: ko}}        -> names (story speakers), gaps only
 - novels/<novel_id>.json {src: ko} fill story lines the same way (gaps only);
   a story upstream has no file for gets translations/novels/<novel_id>/ko_KR.json
 - novel_overrides/<novel_id>.json rewrites story lines the same way (quality fixes,
@@ -82,6 +83,16 @@ def main():
     filled = upstream_has = 0
     for f in sorted((OVERLAY / "additions").glob("*.json")):
         for table, pairs in load(f).items():
+            if table == "_names":
+                # story speaker / display names upstream has no entry for (gaps only)
+                nm = get("names")
+                for src, ko in pairs.items():
+                    if translated(nm, src):
+                        upstream_has += nm[src] != ko
+                    else:
+                        nm[src] = ko
+                        filled += 1
+                continue
             fields = None
             if table != "_outgame_only":
                 fields = st.get(table)
