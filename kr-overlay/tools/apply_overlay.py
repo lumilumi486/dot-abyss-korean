@@ -150,16 +150,16 @@ def main():
     if um_path.exists():
         um = load(um_path)
         for src, ko in um.get("titles", {}).items():
-            for name in ("titles", "outgame"):
+            for name in ("titles", "outgame"):   # upstream mirrors every title into outgame (gallery lists read it there)
                 d = get(name)
-                if name == "titles" or src in d:
+                if True:
                     if d.get(src) != ko:
                         d[src] = ko
                         user_meta += 1
         for src, ko in um.get("descriptions", {}).items():
             for name in ("descriptions", "outgame"):
                 d = get(name)
-                if name == "descriptions" or src in d:
+                if True:
                     if d.get(src) != ko:
                         d[src] = ko
                         user_meta += 1
