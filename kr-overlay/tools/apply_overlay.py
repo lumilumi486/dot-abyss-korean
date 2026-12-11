@@ -140,7 +140,7 @@ def main():
     rule_stats = {}
     rules_path = OVERLAY / "rules.json"
     if rules_path.exists():
-        targets = [get("outgame"), get("descriptions"), get("ability_descriptions")]
+        targets = [get("outgame"), get("descriptions"), get("ability_descriptions"), get("names")]
         targets += [d for fields in get("static").values() for d in fields.values()]
         rule_stats = rules_mod.apply_rules(load(rules_path), targets, baseline)
 
