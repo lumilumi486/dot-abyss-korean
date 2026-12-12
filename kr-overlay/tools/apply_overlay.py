@@ -145,7 +145,7 @@ def main():
     if rules_path.exists():
         targets = [get("outgame"), get("descriptions"), get("ability_descriptions"), get("names")]
         targets += [d for fields in get("static").values() for d in fields.values()]
-        rule_stats = rules_mod.apply_rules(load(rules_path), targets, None)  # ours over upstream: no upstream-majority skipping
+        rule_stats = rules_mod.apply_rules(load(rules_path), targets, baseline)  # term spelling follows upstream unless user_choice
 
     # user-supplied adult-scene translations: replace upstream
     user_meta = user_lines = 0

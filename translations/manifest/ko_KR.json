@@ -1,10 +1,10 @@
 {
-    "names": "8a3be412aae7b6cbe029fe2d54fb29fe",
+    "names": "98a2fa747e64ceed113851e50cc506af",
     "titles": "7efb13540d0353a847b2c26496410427",
     "descriptions": "ac432183bdaba953ce3d2928d516b305",
     "another_name": "cf9a5754cc06edda2a85974db52ad522",
-    "outgame": "ce7d93c20a7f1597118cf6ace7222e80",
-    "static": "f04c31651fce8ed1f6f3e3ba6f29f33f",
+    "outgame": "6e6f90821899789a308820b4b7b36093",
+    "static": "10df93828e4ad5dc098c9357b2fd41ca",
     "novels": {
         "evs_10200010101": "b744aa40d0dea06a7dbb47446504b024",
         "evs_10200010201": "6cdeda7cda796fdfdb8ad36088111230",
@@ -366,7 +366,7 @@
         "hmn_11170100003": "b46b57add2c1174e61a34fd826cf4237",
         "hmn_11180100001": "ce99503def3b7b8dec70923b4fed128b",
         "hmn_11180100002": "b5f426cc70f8f9c287b4b3e4cd993b53",
-        "hmn_11180100003": "33215d057d8832cd9eac524220c31155",
+        "hmn_11180100003": "3d58d71dcd60c8b2d59beec57621645e",
         "hmn_11190100001": "0d3bef9cff1d48e9243d701c9a33cb82",
         "hmn_11190100002": "2da57e7b47cf3a5b090ddaba050bf850",
         "hmn_11190100003": "14d988beb01a342fc44e0458ddb8e08b",
@@ -1311,9 +1311,9 @@
         "mas_1001090101": "8463d0b66ee6cac7c62c6bd212a0f119",
         "mas_1001090201": "f659b9c46dcacfe65e34ee31833abab6",
         "mas_1001090301": "c939e69c8ccb0d75564e6eab1a0e4c40",
-        "mas_1001090401": "cc378984799f0d34379d5cb93ff54e43",
-        "mas_1001090501": "768ba8a6c910a964db3672e47107d0b1",
-        "mas_1001090601": "261ad3dc9f7af927cc65932ada62fe1b",
+        "mas_1001090401": "e28068dfbfba56861170c3764abc34f2",
+        "mas_1001090501": "c3e855c8adc73d00215c9602b013f803",
+        "mas_1001090601": "d148a3df55c6d3b65322d9ccf819fbdd",
         "mas_1001090701": "cb66807df2eb61cfd60c8d5771a6ee6a",
         "mas_1001090801": "1c2f1465dda1573e46a2144105140dca",
         "mas_1001090802": "6d695b896173365bc408e9d63c654c93",
@@ -1572,5 +1572,5 @@
         "men_11360100002": "36cc73a1420351baa6a6330254f223f6",
         "men_11360100003": "b040f305ad562469a8df6052fbbfda9f"
     },
-    "hash": "fc5534394ff2e4c2056b0d29c9b21d8b"
+    "hash": "0ebd20a54177afbe84cce8ba461c639a"
 }
