@@ -1,8 +1,9 @@
 """Apply this fork's Korean overlay on top of the upstream translation files.
 
 The overlay never edits upstream data blindly:
-- additions/*.json fill only gaps. If upstream already has a real translation
-  for a key, upstream wins and the addition is reported as "upstream has it".
+PRIORITY (owner's rule, 2026-12-12): 1) user-supplied (user_r18) 2) this overlay's
+translations 3) upstream translation 4) original text.
+- additions/*.json REPLACE upstream values (count of differing upstream values reported).
     {"<m_table>": {src: ko}}   -> outgame + every field of that static table
     {"_outgame_only": {src: ko}} -> outgame only (strings collected on screen)
     {"_names": {src: ko}}        -> names (story speakers), gaps only
@@ -87,9 +88,9 @@ def main():
                 # story speaker / display names upstream has no entry for (gaps only)
                 nm = get("names")
                 for src, ko in pairs.items():
-                    if translated(nm, src):
-                        upstream_has += nm[src] != ko
-                    else:
+                    if translated(nm, src) and nm[src] != ko:
+                        upstream_has += 1
+                    if nm.get(src) != ko:
                         nm[src] = ko
                         filled += 1
                 continue
@@ -99,14 +100,13 @@ def main():
                 if not fields:
                     sys.exit(f"{f.name}: table {table} not in static bundle")
             for src, ko in pairs.items():
-                if translated(og, src):
-                    upstream_has += og[src] != ko
-                else:
+                if translated(og, src) and og[src] != ko:
+                    upstream_has += 1
+                if og.get(src) != ko:
                     og[src] = ko
                     filled += 1
                 for d in (fields or {}).values():
-                    if not translated(d, src):
-                        d[src] = ko
+                    d[src] = ko
 
     applied = conflicts = 0
     ov_path = OVERLAY / "overrides.json"
@@ -132,8 +132,11 @@ def main():
                 d[src] = e["to"]
                 applied += 1
             else:
+                # upstream changed since the override was written: ours still wins (priority rule)
+                d[src] = e["to"]
+                applied += 1
                 conflicts += 1
-                report.append(f"CONFLICT {target} {src[:30]!r}: upstream now {str(cur)[:40]!r}")
+                report.append(f"upstream changed, ours kept {target} {src[:30]!r}: upstream now {str(cur)[:40]!r}")
 
     sys.path.insert(0, str(Path(__file__).parent))
     import rules as rules_mod
@@ -142,7 +145,7 @@ def main():
     if rules_path.exists():
         targets = [get("outgame"), get("descriptions"), get("ability_descriptions"), get("names")]
         targets += [d for fields in get("static").values() for d in fields.values()]
-        rule_stats = rules_mod.apply_rules(load(rules_path), targets, baseline)
+        rule_stats = rules_mod.apply_rules(load(rules_path), targets, None)  # ours over upstream: no upstream-majority skipping
 
     # user-supplied adult-scene translations: replace upstream
     user_meta = user_lines = 0
@@ -186,7 +189,7 @@ def main():
         cur = load(target) if target.exists() else {}
         n = 0
         for src, ko in load(f).items():
-            if not translated(cur, src):
+            if cur.get(src) != ko:
                 cur[src] = ko
                 n += 1
         if n:
@@ -239,7 +242,7 @@ def main():
     import font_safe
     fs_files, fs_values = font_safe.apply(ROOT)
 
-    print(f"additions filled {filled} (upstream already translated differently: {upstream_has}); "
+    print(f"additions applied {filled} (replaced a different upstream translation: {upstream_has}); "
           f"story lines filled {novel_filled} in {novel_files} files; "
           f"overrides applied {applied}, conflicts {conflicts}; "
           f"font-safe glyphs fixed in {fs_values} values / {fs_files} files; "
