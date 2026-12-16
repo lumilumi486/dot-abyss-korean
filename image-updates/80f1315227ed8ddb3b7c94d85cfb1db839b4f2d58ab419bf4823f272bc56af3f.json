@@ -1,12 +1,37 @@
 {
   "version": 1,
   "baseline": "80f1315227ed8ddb3b7c94d85cfb1db839b4f2d58ab419bf4823f272bc56af3f",
-  "revision": 2,
+  "revision": 4,
   "items": {
     "BannerS_1092001": {
       "sha256": "37dc9bee39d0d820d26e25c3c8b8683fef9ed6913f07dc1deaab00f30b9b117f",
       "size": 158653,
       "tag": "image-ko-20261215-01"
+    },
+    "BannerS_7010038_0": {
+      "sha256": "3335bb8292a921300b61fc82d20546afa340e77a81058896b79521beb6f394c4",
+      "size": 164047,
+      "tag": "image-ko-20261216-02"
+    },
+    "BannerS_7010038_1": {
+      "sha256": "43f63e9b5f1008d3ad7352ca04fbf125058f94f3d7580ba97cf8090a6daf9361",
+      "size": 163049,
+      "tag": "image-ko-20261216-01"
+    },
+    "BannerS_7020010": {
+      "sha256": "6b01faf57837625b6d0b1dec1feb003869d76f4d73f4b5c501dc3c00a78de06c",
+      "size": 169269,
+      "tag": "image-ko-20261216-02"
+    },
+    "BannerS_7020010_0": {
+      "sha256": "15072707039f841819bc3d81fe8d6446c0ddbd728d650f9fa4ec0ca428370d2f",
+      "size": 167879,
+      "tag": "image-ko-20261216-02"
+    },
+    "CharaName_110101000": {
+      "sha256": "3771a091e74ed0aafeca2421bec1f4adf7899c3dd6798fe360672d1404cadc2f",
+      "size": 110485,
+      "tag": "image-ko-20261216-01"
     },
     "EventLogo_1020008": {
       "sha256": "ac4df126fd493852d072121165d38c18796c343157cecb37bbc973e88cc99ac3",
@@ -22,6 +47,21 @@
       "sha256": "94e0f9b9710ec3a378d9a573f17c4d10feb230544fca0ecfd24e26ff43b265b7",
       "size": 267822,
       "tag": "image-ko-20261215-01"
+    },
+    "GachaLogo_7010038": {
+      "sha256": "03e688d0d330c2b60287c58ce4aac2c71ef0e1301cdaa7ed0a9deba6bcb9f826",
+      "size": 201368,
+      "tag": "image-ko-20261216-01"
+    },
+    "GachaLogo_7020010": {
+      "sha256": "3a5b2bfb1280f0ae5719c17b238b357da64151c3e088119e35da6341be35706b",
+      "size": 208008,
+      "tag": "image-ko-20261216-02"
+    },
+    "LoginBonus_Logo_1020008": {
+      "sha256": "ff7472e5dd86450797cf07afd7f9c240f3ba207719c86cdf4625becc56cbdd78",
+      "size": 653430,
+      "tag": "image-ko-20261216-01"
     }
   }
 }
