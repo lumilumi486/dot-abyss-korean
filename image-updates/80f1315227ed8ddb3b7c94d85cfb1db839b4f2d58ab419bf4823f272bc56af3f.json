@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "baseline": "80f1315227ed8ddb3b7c94d85cfb1db839b4f2d58ab419bf4823f272bc56af3f",
+  "revision": 2,
+  "items": {
+    "BannerS_1092001": {
+      "sha256": "37dc9bee39d0d820d26e25c3c8b8683fef9ed6913f07dc1deaab00f30b9b117f",
+      "size": 158653,
+      "tag": "image-ko-20261215-01"
+    },
+    "EventLogo_1020008": {
+      "sha256": "ac4df126fd493852d072121165d38c18796c343157cecb37bbc973e88cc99ac3",
+      "size": 368088,
+      "tag": "image-ko-20261215-02"
+    },
+    "EventLogo_1092001": {
+      "sha256": "25c8b285c5210d7f349da2eab3e6473452c983221cf72e7a4504f92d9e25cda3",
+      "size": 299568,
+      "tag": "image-ko-20261215-02"
+    },
+    "EventLogo_1093001": {
+      "sha256": "94e0f9b9710ec3a378d9a573f17c4d10feb230544fca0ecfd24e26ff43b265b7",
+      "size": 267822,
+      "tag": "image-ko-20261215-01"
+    }
+  }
+}
