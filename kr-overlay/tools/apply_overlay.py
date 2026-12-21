@@ -147,7 +147,7 @@ def main():
         targets += [d for fields in get("static").values() for d in fields.values()]
         rule_stats = rules_mod.apply_rules(load(rules_path), targets, baseline)  # term spelling follows upstream unless user_choice
 
-    # [user] highlight 열정 (#FF5050) and 충격 (#6B8CFF) in Nether Abyss Code descriptions
+    # [user] highlight 열정 (#FF5050), 충격 (#6B8CFF), 프론트 (#FFB84D), 백 (#4FD1C5) in Nether Abyss Code descriptions
     nether_code_keys = set()
     for tbl in ("m_nether_codes", "m_nether_code_category_skills"):
         for d in st.get(tbl, {}).values():
@@ -158,17 +158,22 @@ def main():
     nether_colored = 0
     _re_passion = re.compile(r"(?<!#FF5050>)열정(?!</color>)")
     _re_impact = re.compile(r"(?<!#6B8CFF>)충격(?!</color>)")
+    _re_front = re.compile(r"(?<!#FFB84D>)프론트(?!</color>)")
+    _re_back = re.compile(r"(?<![가-힣>])백(?!(?:분|전|년|배|만|억|개|회|명|초|%|</color>))")
     nether_targets = [og] + [d for tbl in ("m_nether_codes", "m_nether_code_category_skills") for d in st.get(tbl, {}).values()]
     for d in nether_targets:
         for k in nether_code_keys:
             v = d.get(k)
-            if isinstance(v, str) and v != k and ("열정" in v or "충격" in v):
+            if isinstance(v, str) and v != k and ("열정" in v or "충격" in v or "프론트" in v or ("백" in v and "バック" in k)):
                 nv = _re_passion.sub("<color=#FF5050>열정</color>", v)
                 nv = _re_impact.sub("<color=#6B8CFF>충격</color>", nv)
+                nv = _re_front.sub("<color=#FFB84D>프론트</color>", nv)
+                if "バック" in k:
+                    nv = _re_back.sub("<color=#4FD1C5>백</color>", nv)
                 if nv != v:
                     d[k] = nv
                     nether_colored += 1
-    print(f"nether code emblem colour highlights applied: {nether_colored}")
+    print(f"nether code emblem/position colour highlights applied: {nether_colored}")
 
     # user-supplied adult-scene translations: replace upstream
     user_meta = user_lines = 0
