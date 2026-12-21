@@ -86253,6 +86253,8 @@
     "送る": "보내기",
     "難易度係数": "난이도 계수",
     "あと禁域調査ポイント": "남은 금역 조사 포인트",
+    "先行リリース中！": "선행 출시 중!",
+    "先行リリース中！\n": "선행 출시 중!\n",
     "クエスト中、飛行して移動 / スキルチャージされず、フォースチェイン以外でスキルを使用できない\n【発動条件】通常攻撃を2回行う\n【効果】次回の通常攻撃が、満腹度1ごとにダメージ倍率が【{[bonus]}】上昇 / 自身に満腹度を【1】付与（満腹度は最大10まで）に変化<br>【覚醒効果】자신의 공격력과 방어력, 최대 HP가 【{[stats]}】 상승": "퀘스트 중 비행하여 이동 / 스킬이 충전되지 않으며 포스 체인 외에는 스킬 사용 불가\n【발동 조건】일반 공격 2회\n【효과】다음 일반 공격이 포만도 1마다 대미지 배율이 【{[bonus]}】 상승하고 자신에게 포만도를 【1】 부여하는 공격으로 변경(포만도 최대 10)<br>【각성 효과】자신의 공격력과 방어력, 최대 HP가 【{[stats]}】 상승",
     "参加したフォースチェインの種類に応じて効果を発動 / 紋章：衝撃を10消費し、攻撃力UPと防御力UPの効果倍率が【{[IMPACTSUCCESS.ATTACKUP1.RATE_PERCENT]}】に変化\nフロント：光・闇・無属性の味方全体に被ダメージDOWN【{[FCFRONT.TAKENDAMAGEDOWN.FIXED_PERCENT]} / 20秒】\nバック：光・闇・無属性の味方全体に会心率UP【{[FCBACK.CRITICALUP.FIXED_PERCENT]} / 20秒】\nアシスト：光・闇・無属性の味方全体に自身の最大HP【{[FCASSIST.RECOVER.HEAL_PERCENT]}】分の回復": "참가한 포스 체인의 종류에 따라 효과 발동 / 문장: 충격을 10 소비하고 공격력 UP과 방어력 UP의 효과 배율이 【{[IMPACTSUCCESS.ATTACKUP1.RATE_PERCENT]}】로 변경\n프론트: 충격(빛·어둠·무 속성) 아군 전체에게 받는 대미지 DOWN 【{[FCFRONT.TAKENDAMAGEDOWN.FIXED_PERCENT]} / 20초】\n백: 충격(빛·어둠·무 속성) 아군 전체에게 치명타 확률 UP 【{[FCBACK.CRITICALUP.FIXED_PERCENT]} / 20초】\n어시스트: 충격(빛·어둠·무 속성) 아군 전체를 자신의 최대 HP 【{[FCASSIST.RECOVER.HEAL_PERCENT]}】만큼 회복",
     "付与効果：炎上【{[DEFENSIVE.SKILL.ABNORMAL_DURATION]}秒 / 成功率:{[DEFENSIVE.SKILL.ABNORMAL_PROBABILITY]}】\nターゲット：範囲内の敵全体\n検知範囲：[DEFENSIVE.RANGE.X]m × [DEFENSIVE.RANGE.Z]m\n発動回数：[DEFENSIVE.DURABILITY_COUNT]回\n復活間隔：[DEFENSIVE.REPAIR_COOL_TIME]秒": "부여 효과: 발화【{[DEFENSIVE.SKILL.ABNORMAL_DURATION]}초 / 성공률:{[DEFENSIVE.SKILL.ABNORMAL_PROBABILITY]}】\n대상: 범위 내 적 전체\n감지 범위: [DEFENSIVE.RANGE.X]m × [DEFENSIVE.RANGE.Z]m\n발동 횟수: [DEFENSIVE.DURABILITY_COUNT]회\n재생 간격: [DEFENSIVE.REPAIR_COOL_TIME]초",
