@@ -147,6 +147,29 @@ def main():
         targets += [d for fields in get("static").values() for d in fields.values()]
         rule_stats = rules_mod.apply_rules(load(rules_path), targets, baseline)  # term spelling follows upstream unless user_choice
 
+    # [user] highlight 열정 (#FF5050) and 충격 (#6B8CFF) in Nether Abyss Code descriptions
+    nether_code_keys = set()
+    for tbl in ("m_nether_codes", "m_nether_code_category_skills"):
+        for d in st.get(tbl, {}).values():
+            nether_code_keys.update(d.keys())
+    n21_path = OVERLAY / "additions" / "2026-12-21-nether.json"
+    if n21_path.exists():
+        nether_code_keys.update(load(n21_path).get("_outgame_only", {}).keys())
+    nether_colored = 0
+    _re_passion = re.compile(r"(?<!#FF5050>)열정(?!</color>)")
+    _re_impact = re.compile(r"(?<!#6B8CFF>)충격(?!</color>)")
+    nether_targets = [og] + [d for tbl in ("m_nether_codes", "m_nether_code_category_skills") for d in st.get(tbl, {}).values()]
+    for d in nether_targets:
+        for k in nether_code_keys:
+            v = d.get(k)
+            if isinstance(v, str) and v != k and ("열정" in v or "충격" in v):
+                nv = _re_passion.sub("<color=#FF5050>열정</color>", v)
+                nv = _re_impact.sub("<color=#6B8CFF>충격</color>", nv)
+                if nv != v:
+                    d[k] = nv
+                    nether_colored += 1
+    print(f"nether code emblem colour highlights applied: {nether_colored}")
+
     # user-supplied adult-scene translations: replace upstream
     user_meta = user_lines = 0
     um_path = OVERLAY / "user_r18" / "meta.json"
