@@ -1,10 +1,10 @@
 {
-    "names": "f0a4b129876198a0f89b7331270c0698",
-    "titles": "e8bb6d23bcc072368a144c365a5f80d4",
-    "descriptions": "eee29a35b4df9281c3a0aa5fe6cc30ec",
-    "another_name": "fc8d0e65919b5d7e4a3282795ddfba5c",
-    "outgame": "88f0e81086120d46444582b87ba13d5a",
-    "static": "2985acaf039da781d1d7a99e04a46556",
+    "names": "67f6701f91d84136e57d55c3f8db9116",
+    "titles": "1e90873b93f69f396e1dda890347f3bd",
+    "descriptions": "137f4baaef7160ea1396446d9ee9d205",
+    "another_name": "84ddec78f1d019a3fdbb43bbd183eb13",
+    "outgame": "4bc2c2fd56508bd440cd1fb7045066a4",
+    "static": "bd716a0ec494c8b7c1ce284d161ac862",
     "novels": {
         "evs_10200010101": "b744aa40d0dea06a7dbb47446504b024",
         "evs_10200010201": "6cdeda7cda796fdfdb8ad36088111230",
@@ -348,9 +348,9 @@
         "hmn_11010100001": "8f201d45a0331987e914add2431d12a7",
         "hmn_11010100002": "6b88ce807ac76ad07ed56ec028c8d4d6",
         "hmn_11010100003": "5896d16fda91132b8878ea5cb17bcf5c",
-        "hmn_11020100001": "995aca45df71d64509b60973339d46ee",
+        "hmn_11020100001": "9c1d87c1ee1d6c4bdf341f09239b87fe",
         "hmn_11020100002": "2a4d2db482cfa43a8dfad567944fa2ca",
-        "hmn_11020100003": "6f5e6066929535434bacd6338558c3ab",
+        "hmn_11020100003": "638b57cec11c9d8a948c11cc5ca43904",
         "hmn_11030100001": "3b0285dd9cf4af7fcca83c2b64bbc6cd",
         "hmn_11030100002": "4463539342e02362d6ac5749a1e2650c",
         "hmn_11030100003": "9fc37731b7470937172512eda9a7b524",
@@ -1072,7 +1072,7 @@
         "hmr_11020100021": "8d9cdb9ae711d6aa3899eb61695e103a",
         "hmr_11020100022": "0b2a1270a73533024f312724cc2ac152",
         "hmr_11020100023": "cfaf5a3103f47dd2a908946fdf50fd8e",
-        "hmr_11020100031": "5761d28d8ebf43247fb4c4833b4617dc",
+        "hmr_11020100031": "1e11c9f2f9559a61c96fc2b9c90cbb58",
         "hmr_11020100032": "61accc8a5714b5df0fbc1175d79e99c2",
         "hmr_11020100033": "e128752496074bbda141b7a199c1d424",
         "hmr_11030100011": "888fdf3ce59910d168a30c2f0184b781",
@@ -1602,5 +1602,5 @@
         "men_11360100002": "36cc73a1420351baa6a6330254f223f6",
         "men_11360100003": "b040f305ad562469a8df6052fbbfda9f"
     },
-    "hash": "3ba30bb3f1070a726ea7b22f32ca516d"
+    "hash": "0415dadb8a03335ebd9f3a2baebd940c"
 }
