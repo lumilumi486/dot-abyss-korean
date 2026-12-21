@@ -1,12 +1,32 @@
 {
   "version": 1,
   "baseline": "80f1315227ed8ddb3b7c94d85cfb1db839b4f2d58ab419bf4823f272bc56af3f",
-  "revision": 4,
+  "revision": 5,
   "items": {
+    "BannerS_1040004": {
+      "sha256": "bce6125c1a8f64aee491ec9f56e1b78e45e845251fb8937416f5dd63251e93ce",
+      "size": 162389,
+      "tag": "image-ko-20261221-01"
+    },
+    "BannerS_1050004": {
+      "sha256": "c845f25e98dc0d61adfd154a12024369e1ef832376f52ca16d18c7473d71591f",
+      "size": 178864,
+      "tag": "image-ko-20261221-01"
+    },
     "BannerS_1092001": {
       "sha256": "37dc9bee39d0d820d26e25c3c8b8683fef9ed6913f07dc1deaab00f30b9b117f",
       "size": 158653,
       "tag": "image-ko-20261215-01"
+    },
+    "BannerS_1300020": {
+      "sha256": "334ede12d44bdce290087a8c1966166c552449ab4d4ed272330a40c2c2562d84",
+      "size": 172085,
+      "tag": "image-ko-20261221-01"
+    },
+    "BannerS_1300021": {
+      "sha256": "7325a31dcc4aa7bbea13dcf347fd81055161b6965eb149e5245a2ac992a47d44",
+      "size": 157132,
+      "tag": "image-ko-20261221-01"
     },
     "BannerS_7010038_0": {
       "sha256": "3335bb8292a921300b61fc82d20546afa340e77a81058896b79521beb6f394c4",
@@ -18,6 +38,16 @@
       "size": 163049,
       "tag": "image-ko-20261216-01"
     },
+    "BannerS_7010041_0": {
+      "sha256": "f4688f9206a35afdee6eb52909516060189a901ee1f4e470c18e1d4c0d2d2f57",
+      "size": 174252,
+      "tag": "image-ko-20261221-01"
+    },
+    "BannerS_7010041_1": {
+      "sha256": "9fc1d914e6884e4de0d49359c7dd2b227cb224499968c08d638dd7b54509a0a9",
+      "size": 170397,
+      "tag": "image-ko-20261221-01"
+    },
     "BannerS_7020010": {
       "sha256": "6b01faf57837625b6d0b1dec1feb003869d76f4d73f4b5c501dc3c00a78de06c",
       "size": 169269,
@@ -28,15 +58,40 @@
       "size": 167879,
       "tag": "image-ko-20261216-02"
     },
+    "BannerS_Arena_7010041_1": {
+      "sha256": "24b345e1180a51c47ea29e795fb455270ca69f276f0b57d5b996aef70170df77",
+      "size": 167170,
+      "tag": "image-ko-20261221-01"
+    },
     "CharaName_110101000": {
       "sha256": "3771a091e74ed0aafeca2421bec1f4adf7899c3dd6798fe360672d1404cadc2f",
       "size": 110485,
       "tag": "image-ko-20261216-01"
     },
+    "CharaName_110201000": {
+      "sha256": "1f72e4c84cbaf3344715954a73dacc663bc442b6af7b8753225cecf56e6d5d7e",
+      "size": 123611,
+      "tag": "image-ko-20261221-01"
+    },
+    "Common_Item_M_511200072": {
+      "sha256": "1222274a8656ac7e7ad370a3be33a60bc13936d44c453e5d1341615b8ee69deb",
+      "size": 33963,
+      "tag": "image-ko-20261221-01"
+    },
     "EventLogo_1020008": {
       "sha256": "ac4df126fd493852d072121165d38c18796c343157cecb37bbc973e88cc99ac3",
       "size": 368088,
       "tag": "image-ko-20261215-02"
+    },
+    "EventLogo_1040000": {
+      "sha256": "dc62a01fa81685e5d21b0559a4f5c9a2e048923a882c33b5b5ad37e6bf94edcf",
+      "size": 273312,
+      "tag": "image-ko-20261221-01"
+    },
+    "EventLogo_1050004": {
+      "sha256": "6b3c4e3fe0bc642ad9d027145789b4f94c07b59c31764eada0db9e26d53a6565",
+      "size": 309516,
+      "tag": "image-ko-20261221-01"
     },
     "EventLogo_1092001": {
       "sha256": "25c8b285c5210d7f349da2eab3e6473452c983221cf72e7a4504f92d9e25cda3",
@@ -48,10 +103,20 @@
       "size": 267822,
       "tag": "image-ko-20261215-01"
     },
+    "EventLogo_1500014": {
+      "sha256": "829ad31a2421a7027242ac45457d82794db1b82be064f8243127d06c9c53c21c",
+      "size": 381912,
+      "tag": "image-ko-20261221-01"
+    },
     "GachaLogo_7010038": {
       "sha256": "03e688d0d330c2b60287c58ce4aac2c71ef0e1301cdaa7ed0a9deba6bcb9f826",
       "size": 201368,
       "tag": "image-ko-20261216-01"
+    },
+    "GachaLogo_7010041": {
+      "sha256": "47aae236f02bf72299e9cd5ab0d9b037a3b0b8933438a06396684f03caf9f2a7",
+      "size": 241435,
+      "tag": "image-ko-20261221-01"
     },
     "GachaLogo_7020010": {
       "sha256": "3a5b2bfb1280f0ae5719c17b238b357da64151c3e088119e35da6341be35706b",
@@ -62,6 +127,16 @@
       "sha256": "ff7472e5dd86450797cf07afd7f9c240f3ba207719c86cdf4625becc56cbdd78",
       "size": 653430,
       "tag": "image-ko-20261216-01"
+    },
+    "LoginBonus_Logo_1040004": {
+      "sha256": "fef794c93da2b1105bd4ecb1a49ca2165b999da234cc580e8837e7a35c0a7387",
+      "size": 442876,
+      "tag": "image-ko-20261221-01"
+    },
+    "TitleTag_6002004": {
+      "sha256": "5b050861a7b7abbc85979e9f14d0c05fd5b7cc7f8a00e744ed8a68deedbfb4dd",
+      "size": 87923,
+      "tag": "image-ko-20261221-01"
     }
   }
 }
