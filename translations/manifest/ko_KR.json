@@ -3,8 +3,8 @@
     "titles": "e8bb6d23bcc072368a144c365a5f80d4",
     "descriptions": "eee29a35b4df9281c3a0aa5fe6cc30ec",
     "another_name": "fc8d0e65919b5d7e4a3282795ddfba5c",
-    "outgame": "302a7ccb1e9fa93f8eceb0869eca3d4f",
-    "static": "0be8993a5479a3c792da8661583febe4",
+    "outgame": "47d7078b6581dfc7bf216981174f910e",
+    "static": "257a2be5f42ab1586c23eb96291069e1",
     "novels": {
         "evs_10200010101": "b744aa40d0dea06a7dbb47446504b024",
         "evs_10200010201": "6cdeda7cda796fdfdb8ad36088111230",
@@ -97,6 +97,7 @@
         "evs_10400010101": "e2fceffa517283e55affb67bcca9fe0c",
         "evs_10400010201": "102bbc063857dd8d196661efc8f9c54d",
         "evs_10400010202": "0accbc22ea9452f005d55331dc0f4ba7",
+        "evs_10400010301": "e33a53f2a723146debcad577e1b19aaa",
         "evs_10600010101": "2b43148d61780447f3ec2ec589f87138",
         "evs_10600020101": "54f98dc608953a23f465bc284104cbdb",
         "evs_10600020201": "13ac703655e8c3ee606b24acb47756e7",
@@ -1588,5 +1589,5 @@
         "men_11360100002": "36cc73a1420351baa6a6330254f223f6",
         "men_11360100003": "b040f305ad562469a8df6052fbbfda9f"
     },
-    "hash": "fa443f0ebc46c6fb2a183cc0a41e2ec3"
+    "hash": "24923f59aae9820076e5e965c301a72e"
 }
