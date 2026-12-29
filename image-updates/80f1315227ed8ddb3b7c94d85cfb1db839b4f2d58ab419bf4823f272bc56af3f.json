@@ -1,8 +1,23 @@
 {
   "version": 1,
   "baseline": "80f1315227ed8ddb3b7c94d85cfb1db839b4f2d58ab419bf4823f272bc56af3f",
-  "revision": 5,
+  "revision": 6,
   "items": {
+    "BannerM_1700008": {
+      "sha256": "2baef1f5c455a57fae75c91c61c67159fec304186636f84b492c5d3b53469534",
+      "size": 1297511,
+      "tag": "image-ko-20261229-01"
+    },
+    "BannerS_1020009_1": {
+      "sha256": "6c6bdfdedb6cbebd2a7cda5d560f64118ecdb7f756542ff32799e6e51b337734",
+      "size": 158662,
+      "tag": "image-ko-20261229-01"
+    },
+    "BannerS_1020009_2": {
+      "sha256": "524a6cb895f5189a4e05305a1889d7ae2c0c2b08aa5d4f4bc8d099e1d8ed2c8a",
+      "size": 161744,
+      "tag": "image-ko-20261229-01"
+    },
     "BannerS_1040004": {
       "sha256": "bce6125c1a8f64aee491ec9f56e1b78e45e845251fb8937416f5dd63251e93ce",
       "size": 162389,
@@ -12,6 +27,11 @@
       "sha256": "c845f25e98dc0d61adfd154a12024369e1ef832376f52ca16d18c7473d71591f",
       "size": 178864,
       "tag": "image-ko-20261221-01"
+    },
+    "BannerS_1090008_1": {
+      "sha256": "8e19cead1b7b8bd22b1bd481eaa849a2d9cf5ef5f9cf08d6a514c3fd59a4d976",
+      "size": 165328,
+      "tag": "image-ko-20261229-01"
     },
     "BannerS_1092001": {
       "sha256": "37dc9bee39d0d820d26e25c3c8b8683fef9ed6913f07dc1deaab00f30b9b117f",
@@ -27,6 +47,11 @@
       "sha256": "7325a31dcc4aa7bbea13dcf347fd81055161b6965eb149e5245a2ac992a47d44",
       "size": 157132,
       "tag": "image-ko-20261221-01"
+    },
+    "BannerS_1300022": {
+      "sha256": "6bc30c6e9d2cadcad344058f5f692e0e697cf3d9ffd9208a0b2e0c81fb64ea23",
+      "size": 175366,
+      "tag": "image-ko-20261229-01"
     },
     "BannerS_7010038_0": {
       "sha256": "3335bb8292a921300b61fc82d20546afa340e77a81058896b79521beb6f394c4",
@@ -48,6 +73,36 @@
       "size": 170397,
       "tag": "image-ko-20261221-01"
     },
+    "BannerS_7010042_0": {
+      "sha256": "c7e5556e8973b00ba6c12f665a806bbb3d3f2173936429affbe3f236da2565f8",
+      "size": 163868,
+      "tag": "image-ko-20261229-01"
+    },
+    "BannerS_7010042_1": {
+      "sha256": "6c08e4ba79ebc4b18e95dda5aeaacde7af0885b503c8986d72584594c5495ed6",
+      "size": 165527,
+      "tag": "image-ko-20261229-01"
+    },
+    "BannerS_7010043_0": {
+      "sha256": "b3b24f76d6106c71a1a22bbc413f5e5cad8914fde0ea723400d60e38bcd5ea42",
+      "size": 167568,
+      "tag": "image-ko-20261229-01"
+    },
+    "BannerS_7010043_1": {
+      "sha256": "3021fbe038d16c0a31b45537f659fa18f8d72fae6295c100df497b55653f5569",
+      "size": 167632,
+      "tag": "image-ko-20261229-01"
+    },
+    "BannerS_7010044": {
+      "sha256": "f439e61ab198dd7e2739b2ebc42935f54a203314c8f9c22d7b4935382706f2de",
+      "size": 168864,
+      "tag": "image-ko-20261229-01"
+    },
+    "BannerS_7010047_0": {
+      "sha256": "cb7075229c1c0ae08b8dabe189e146290dbbcd781363b0143af01da696337804",
+      "size": 175064,
+      "tag": "image-ko-20261229-01"
+    },
     "BannerS_7020010": {
       "sha256": "6b01faf57837625b6d0b1dec1feb003869d76f4d73f4b5c501dc3c00a78de06c",
       "size": 169269,
@@ -57,6 +112,16 @@
       "sha256": "15072707039f841819bc3d81fe8d6446c0ddbd728d650f9fa4ec0ca428370d2f",
       "size": 167879,
       "tag": "image-ko-20261216-02"
+    },
+    "BannerS_7020011": {
+      "sha256": "0f83f71465f88b74c151acb85404833d97f3b2d5c33667e501d5480b03531185",
+      "size": 174746,
+      "tag": "image-ko-20261229-01"
+    },
+    "BannerS_7020011_0": {
+      "sha256": "57664c98241653004bd5963fda85fd0b25c886c3401aaba82e9096e3e0ee783e",
+      "size": 173793,
+      "tag": "image-ko-20261229-01"
     },
     "BannerS_Arena_7010041_1": {
       "sha256": "24b345e1180a51c47ea29e795fb455270ca69f276f0b57d5b996aef70170df77",
@@ -73,6 +138,26 @@
       "size": 123611,
       "tag": "image-ko-20261221-01"
     },
+    "CharaName_113301000": {
+      "sha256": "fca048d78729b1e9e728e0b001c5ee643714b8d45d5a5c1a81f16e6cd58eec46",
+      "size": 95344,
+      "tag": "image-ko-20261229-01"
+    },
+    "CharaName_113801000": {
+      "sha256": "b0cde2c32823f8d1bc4aaadf3b56cae87cd709a8f786fbad24d91545c4af7731",
+      "size": 122654,
+      "tag": "image-ko-20261229-01"
+    },
+    "CharaName_113901000": {
+      "sha256": "f51a4e2b562b3ead6f1923de9217901004c7a6715d69aab405e9f6887fb0eade",
+      "size": 96068,
+      "tag": "image-ko-20261229-01"
+    },
+    "CharaName_115301000": {
+      "sha256": "677cd97633f45682a2ba50cbfddcff98c35c485567ec3c07cf3da34277a1b590",
+      "size": 140691,
+      "tag": "image-ko-20261229-01"
+    },
     "Common_Item_M_511200072": {
       "sha256": "1222274a8656ac7e7ad370a3be33a60bc13936d44c453e5d1341615b8ee69deb",
       "size": 33963,
@@ -83,6 +168,11 @@
       "size": 368088,
       "tag": "image-ko-20261215-02"
     },
+    "EventLogo_1020009": {
+      "sha256": "e04ed3cd882e47fa6c79f5812b147616b2aa36d4c31fec3d22196b2af46ce115",
+      "size": 309150,
+      "tag": "image-ko-20261229-01"
+    },
     "EventLogo_1040000": {
       "sha256": "dc62a01fa81685e5d21b0559a4f5c9a2e048923a882c33b5b5ad37e6bf94edcf",
       "size": 273312,
@@ -92,6 +182,11 @@
       "sha256": "6b3c4e3fe0bc642ad9d027145789b4f94c07b59c31764eada0db9e26d53a6565",
       "size": 309516,
       "tag": "image-ko-20261221-01"
+    },
+    "EventLogo_1090008": {
+      "sha256": "d61922a3cc17e212f54fde0ec981307d087b187ddc75668b68e132aed748f59a",
+      "size": 219513,
+      "tag": "image-ko-20261229-01"
     },
     "EventLogo_1092001": {
       "sha256": "25c8b285c5210d7f349da2eab3e6473452c983221cf72e7a4504f92d9e25cda3",
@@ -108,6 +203,66 @@
       "size": 381912,
       "tag": "image-ko-20261221-01"
     },
+    "EventLogo_1500015": {
+      "sha256": "0817387d1729d889007516629b32b3c0a8bb5f3c68b44be1773d22d7c79af04c",
+      "size": 667224,
+      "tag": "image-ko-20261229-01"
+    },
+    "EventTips_1020009_1": {
+      "sha256": "2d5942e24c0ba43e2ed00194cc05b9a3fc27e84e2df4e9b0d97e94d7aa6d6249",
+      "size": 2602072,
+      "tag": "image-ko-20261229-01"
+    },
+    "EventTips_1020009_2": {
+      "sha256": "f93fa3d1d0465097230184adee790cf6cca4f0bc339b40edfe8a08649805d0df",
+      "size": 2578326,
+      "tag": "image-ko-20261229-01"
+    },
+    "EventTips_1020009_3": {
+      "sha256": "0ca97b471dc5fe78407920684d4f6ed5143f43509c64546efeaa8f2cbfd88ab6",
+      "size": 2616810,
+      "tag": "image-ko-20261229-01"
+    },
+    "EventTips_1090008_1": {
+      "sha256": "ae0b45ce271916c02296c21ebffca0b00b7dd36ddf83ce3a1c3f0ac3719b88df",
+      "size": 2513498,
+      "tag": "image-ko-20261229-01"
+    },
+    "EventTips_1090008_2": {
+      "sha256": "fced00defa7728a14525563ee98c7a2906f02c636b972dbf564db956d5ae25a4",
+      "size": 2601629,
+      "tag": "image-ko-20261229-01"
+    },
+    "EventTips_1090008_3": {
+      "sha256": "f6b004d052382efe08f9bd5cc8adfbcdfd5a32da9e6de44adb1941611f6e88a0",
+      "size": 2852082,
+      "tag": "image-ko-20261229-01"
+    },
+    "GachaBg_7010042": {
+      "sha256": "83fa3ca0bfa05f7be6224767b803b234515991e6312194dc4fe11d26994b90ca",
+      "size": 2325158,
+      "tag": "image-ko-20261229-01"
+    },
+    "GachaBg_7010043": {
+      "sha256": "fa497a5383f017a22d5a60596d8605d492b8a33ac25c82f3aa72b25655ea2b20",
+      "size": 4508884,
+      "tag": "image-ko-20261229-01"
+    },
+    "GachaBg_7010044": {
+      "sha256": "ed306b60878fae0834f64b743715c99c1ffc51d85e3ba42fd04fc5473ec45189",
+      "size": 2616766,
+      "tag": "image-ko-20261229-01"
+    },
+    "GachaBg_7010047": {
+      "sha256": "7d07a9a0ef775399bac453c14a821bd9d7d0c966ce0357210efeb042ce32bdf5",
+      "size": 3493493,
+      "tag": "image-ko-20261229-01"
+    },
+    "GachaBg_7020011": {
+      "sha256": "801b8dee3e8863803b6905e1c4989dd667be949a97ed1b24bb1e37ae7b9856e8",
+      "size": 4365733,
+      "tag": "image-ko-20261229-01"
+    },
     "GachaLogo_7010038": {
       "sha256": "03e688d0d330c2b60287c58ce4aac2c71ef0e1301cdaa7ed0a9deba6bcb9f826",
       "size": 201368,
@@ -118,15 +273,45 @@
       "size": 241435,
       "tag": "image-ko-20261221-01"
     },
+    "GachaLogo_7010042": {
+      "sha256": "5f444089fd5f51747c49e4e7938c75f5a658574d0cdb6169083eea0f9ff11706",
+      "size": 247118,
+      "tag": "image-ko-20261229-01"
+    },
+    "GachaLogo_7010043": {
+      "sha256": "8addc0454cd27b3203b579ab5706eaaefd2941f2b1357f86c658063c231e26d6",
+      "size": 236684,
+      "tag": "image-ko-20261229-01"
+    },
+    "GachaLogo_7010044": {
+      "sha256": "ee8b79752ff8d35a5837fa7eec455aebc4ca26639375df4f9ac4aa787b20dac7",
+      "size": 250991,
+      "tag": "image-ko-20261229-01"
+    },
+    "GachaLogo_7010047": {
+      "sha256": "a4f81b8e165d72518cb4c1843ec0e8d0190c2f4f29fcd1d2f59e2dd03d56981b",
+      "size": 235881,
+      "tag": "image-ko-20261229-01"
+    },
     "GachaLogo_7020010": {
       "sha256": "3a5b2bfb1280f0ae5719c17b238b357da64151c3e088119e35da6341be35706b",
       "size": 208008,
       "tag": "image-ko-20261216-02"
     },
+    "GachaLogo_7020011": {
+      "sha256": "8af30a6543d626a3134d04303a5d0655ededb324fc27fd7a06a014814f045356",
+      "size": 248144,
+      "tag": "image-ko-20261229-01"
+    },
     "LoginBonus_Logo_1020008": {
       "sha256": "ff7472e5dd86450797cf07afd7f9c240f3ba207719c86cdf4625becc56cbdd78",
       "size": 653430,
       "tag": "image-ko-20261216-01"
+    },
+    "LoginBonus_Logo_1020009": {
+      "sha256": "88daf3d652d712f0da1e2d1910560d00bef8f6afe0f9c1cb060eb65028e6622c",
+      "size": 576799,
+      "tag": "image-ko-20261229-01"
     },
     "LoginBonus_Logo_1040004": {
       "sha256": "fef794c93da2b1105bd4ecb1a49ca2165b999da234cc580e8837e7a35c0a7387",
