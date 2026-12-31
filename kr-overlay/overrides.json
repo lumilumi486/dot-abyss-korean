@@ -989,6 +989,10 @@
     "ランダムな<color=#AC83FD>「ペルディオン」</color>の\nスタッフ最大1体に<color=#AC83FD>「料理」</color>を付与。\nそれらのスタッフの満足度+<color=#4CF37B>100%</color>": {
       "from": "무작위 <color=#AC83FD>「페르디온」</color> 스태프 최대 1명에게\n<color=#AC83FD>「요리」</color>를 부여.\n해당 스태프의 만족도 +<color=#4CF37B>100%</color>",
       "to": "무작위 <color=#AC83FD>「페르디온」</color> 스태프 최대 1명에게 <color=#AC83FD>「요리」</color> 부여\n그 스태프들의 만족도 +<color=#4CF37B>100%</color>"
+    },
+    "で": {
+      "from": "데",
+      "to": "로"
     }
   },
   "static/m_nether_floor_event_parts/select_text": {
